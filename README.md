@@ -1,2 +1,2 @@
 # findash
-It's a fullstack project with CLI scaffolding, worker threads, WebSocket live data, and a React dashboard.
+FinDash is a production-inspired FinTech simulation platform that combines a payment gateway, portfolio analytics engine, and real-time React dashboard.
