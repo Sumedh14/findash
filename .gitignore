@@ -1,0 +1,40 @@
+# ----------------------------------------------------------------------
+# 1. DEPENDENCIES (node_modules)
+# ----------------------------------------------------------------------
+
+# Ignore all node_modules folders, regardless of their location in the project.
+node_modules/
+
+# ----------------------------------------------------------------------
+# 2. LOCK FILES
+# ----------------------------------------------------------------------
+
+# Yarn v1 lock file
+# yarn.lock
+
+# NPM lock file
+
+
+# pnpm lock file
+# pnpm-lock.yaml
+
+# ----------------------------------------------------------------------
+# 3. BUILD OUTPUTS / ARTIFACTS
+# ----------------------------------------------------------------------
+
+# Ignore the common build/distribution directories (like the 'dist' folder)
+# Your build tool creates these, so they should not be tracked by Git.
+/dist/
+/build/
+/out/
+
+# ----------------------------------------------------------------------
+# 4. TEMP / LOGS / EDITOR FILES
+# ----------------------------------------------------------------------
+
+# Logs
+npm-debug.log*
+
+# IDE/Editor temporary files (e.g., VS Code)
+.vscode/
+.idea/

@@ -1,0 +1,20 @@
+{
+  "name": "findash",
+  "version": "1.0.0",
+  "description": "It's a fullstack project with CLI scaffolding, worker threads, WebSocket live data, and a React dashboard.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "finDash": "./bin/fin-dash.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
