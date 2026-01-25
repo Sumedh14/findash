@@ -5,9 +5,12 @@
   "type": "module",
   "main": "index.js",
   "bin": {
-    "finDash": "./bin/fin-dash.js"
+    "findash": "./bin/finDash.js"
   },
   "scripts": {
+    "start": "finDash dev",
+    "dev": "finDash dev",
+    "create": "finDash create",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
@@ -15,6 +18,7 @@
   "dependencies": {
     "chart.js": "^4.5.1",
     "react": "^19.2.3",
-    "react-dom": "^19.2.3"
+    "react-dom": "^19.2.3",
+    "ws": "^8.19.0"
   }
 }

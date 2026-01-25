@@ -1,1 +1,1 @@
-import "./bin/fin-dash.js"
+import "./bin/finDash.js"
