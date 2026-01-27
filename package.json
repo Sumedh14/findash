@@ -8,7 +8,6 @@
     "findash": "./bin/finDash.js"
   },
   "scripts": {
-    "start": "finDash dev",
     "dev": "finDash dev",
     "create": "finDash create",
     "test": "echo \"Error: no test specified\" && exit 1"
